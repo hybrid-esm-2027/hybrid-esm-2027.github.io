@@ -11,5 +11,5 @@ disableKinds = ["section", "taxonomy", "term", "rss", "sitemap", "404"]
   dates = "12–14 May 2027"
   # Leave a link empty until the form is live; the page then shows "Opens soon".
   registration_url = ""   # NCAR registration site
-  abstract_url = ""       # Google Form for abstracts
-  contact_email = ""
+  abstract_url = "https://forms.gle/x3vmeqhjs8YXpa4H7"       # Google Form for abstracts
+  contact_email = "dgagne@ucar.edu"
