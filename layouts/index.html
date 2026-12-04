@@ -37,15 +37,16 @@
     <dl class="facts">
       <div><dt>When</dt><dd>{{ site.Params.dates }}</dd></div>
       <div><dt>Where</dt><dd>NSF NCAR Mesa Laboratory, Boulder</dd></div>
-      <div><dt>Registration</dt><dd>{{ with site.Params.registration_url }}<a href="{{ . }}">Open</a>{{ else }}Opens soon{{ end }}</dd></div>
+      <div><dt>Abstracts</dt><dd>{{ with site.Params.abstract_url }}<a href="{{ . }}">Submit</a> (due 29 Jan 2027){{ else }}Opens soon{{ end }}</dd></div>
+      <div><dt>Registration</dt><dd>{{ with site.Params.registration_url }}<a href="{{ . }}">Open</a>{{ else }}Opens in March 2027{{ end }}</dd></div>
     </dl>
 
     <div class="supporters">
       <p class="supporters-label">Supported by</p>
       <ul class="logos">
-        <li><a href="https://ncar.ucar.edu/"><span class="logo-text">NSF NCAR</span></a></li>
+        <li><a href="https://ncar.ucar.edu/"><img src="{{ "logos/nsf-ncar.png" | relURL }}" alt="NSF NCAR"></a></li>
         <li><a href="https://www.colorado.edu/"><img src="{{ "logos/cu-boulder.png" | relURL }}" alt="University of Colorado Boulder"></a></li>
-        <li><a href="https://www.wcrp-climate.org/digital-earths"><span class="logo-text">WCRP Digital Earths</span></a></li>
+        <li><a href="https://www.wcrp-climate.org/digital-earths"><img src="{{ "logos/wcrp-digital-earths.png" | relURL }}" alt="WCRP Digital Earths"></a></li>
       </ul>
     </div>
   </div>
@@ -98,14 +99,14 @@
     <h2>Participate</h2>
     <div class="cards">
       <div class="card">
-        <h3>Registration</h3>
-        <p>Registration is handled by NCAR. A link will appear here when it opens.</p>
-        <div class="card-action">{{ with site.Params.registration_url }}<a class="button" href="{{ . }}">Register</a>{{ else }}<span class="button button-disabled">Opens soon</span>{{ end }}</div>
+        <h3>Abstracts</h3>
+        <p>Abstracts for contributed talks and posters are collected through a short online form. The submission deadline is Friday, 29 January 2027 at 11:59 PM PST.</p>
+        <div class="card-action">{{ with site.Params.abstract_url }}<a class="button" href="{{ . }}">Submit</a>{{ else }}<span class="button button-disabled">Opens soon</span>{{ end }}</div>
       </div>
       <div class="card">
-        <h3>Abstracts</h3>
-        <p>Abstracts for contributed talks and posters are collected through a short online form. The call has not opened yet.</p>
-        <div class="card-action">{{ with site.Params.abstract_url }}<a class="button" href="{{ . }}">Submit an abstract</a>{{ else }}<span class="button button-disabled">Opens soon</span>{{ end }}</div>
+        <h3>Registration</h3>
+        <p>Registration is handled by NCAR. A link will appear here when it opens in March 2027.</p>
+        <div class="card-action">{{ with site.Params.registration_url }}<a class="button" href="{{ . }}">Register</a>{{ else }}<span class="button button-disabled">Opens in March 2027</span>{{ end }}</div>
       </div>
     </div>
     <p class="muted">The schedule will be posted here once speakers are confirmed.</p>

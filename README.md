@@ -23,6 +23,7 @@ hugo server              # http://localhost:1313, live reload
 ```
 
 ## Publishing
+Will test now.
 
 Open a pull request against `main`; merging deploys automatically (Actions → "Deploy site to GitHub Pages").
 
